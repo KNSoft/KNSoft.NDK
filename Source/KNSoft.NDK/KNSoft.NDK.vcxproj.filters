@@ -533,6 +533,9 @@
     <ClInclude Include="..\Include\KNSoft\NDK\Win32\AdvAPI32.h">
       <Filter>Win32</Filter>
     </ClInclude>
+    <ClInclude Include="..\Include\KNSoft\NDK\Win32\ArchiveInt.h">
+      <Filter>Win32</Filter>
+    </ClInclude>
     <ClInclude Include="..\Include\KNSoft\NDK\NT\Version.h">
       <Filter>NT</Filter>
     </ClInclude>
@@ -734,6 +737,9 @@
     </None>
   </ItemGroup>
   <ItemGroup>
+    <Precomp4C_LibCreate Include="WinAPI\KNSoft.NDK.ArchiveInt.xml">
+      <Filter>WinAPI</Filter>
+    </Precomp4C_LibCreate>
     <Precomp4C_LibCreate Include="WinAPI\KNSoft.NDK.Ntdll.Hash.xml">
       <Filter>WinAPI</Filter>
     </Precomp4C_LibCreate>

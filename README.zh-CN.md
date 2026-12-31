@@ -36,6 +36,9 @@ NuGet包[KNSoft.NDK](https://www.nuget.org/packages/KNSoft.NDK)包含所有头�
 - Ntdll Hash API (`(A_SHA/MD4/MD5)(Init/Update/Final)`)
   - [Ntdll.Hash.h](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/Include/KNSoft/NDK/Win32/Ntdll/Ntdll.Hash.h)
   - KNSoft.NDK.Ntdll.Hash.lib (由[KNSoft.NDK.Ntdll.Hash.xml](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/KNSoft.NDK/WinAPI/KNSoft.NDK.Ntdll.Hash.xml)生成)
+- Windows 内置 libarchive（`archiveint.dll`）
+  - [ArchiveInt.h](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/Include/KNSoft/NDK/Win32/ArchiveInt.h)
+  - KNSoft.NDK.ArchiveInt.lib (由[KNSoft.NDK.ArchiveInt.xml](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/KNSoft.NDK/WinAPI/KNSoft.NDK.ArchiveInt.xml)生成)
 - Ntdll CRT
   - KNSoft.NDK.Ntdll.CRT.lib (由[KNSoft.NDK.Ntdll.CRT.xml](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/KNSoft.NDK/WinAPI/KNSoft.NDK.Ntdll.CRT.xml)生成)
 - Windows API 引入库补充
@@ -76,6 +79,7 @@ NuGet包[KNSoft.NDK](https://www.nuget.org/packages/KNSoft.NDK)包含所有头�
 [KNSoft.NDK](https://github.com/KNSoft/KNSoft.NDK)根据[MIT](https://github.com/KNSoft/KNSoft.NDK/blob/main/LICENSE)协议进行许可。
 
 合法使用了来自下列公开项目：
+- [libarchive](https://github.com/libarchive/libarchive) - [BSD-2-Clause](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/Include/KNSoft/NDK/Win32/ArchiveInt.h)
 - phnt（来自[winsiderss/systeminformer](https://github.com/winsiderss/systeminformer/tree/master/phnt)）- [MIT](https://github.com/winsiderss/phnt/blob/master/LICENSE)
 
 和公开源的内容：
