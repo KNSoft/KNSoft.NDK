@@ -1,0 +1,463 @@
+<LibCreate>
+  <Dll Name="archiveint.dll">
+    <Export Name="archive_bzlib_version" CallConv="__stdcall" />
+    <Export Name="archive_clear_error" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_cng_version" CallConv="__stdcall" />
+    <Export Name="archive_commoncrypto_version" CallConv="__stdcall" />
+    <Export Name="archive_compression" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_compression_name" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_copy_error" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_acl" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_acl_add_entry" CallConv="__stdcall" Arg="ptr int int int int ptr" />
+    <Export Name="archive_entry_acl_add_entry_w" CallConv="__stdcall" Arg="ptr int int int int ptr" />
+    <Export Name="archive_entry_acl_clear" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_acl_count" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_acl_from_text" CallConv="__stdcall" Arg="ptr ptr int" />
+    <Export Name="archive_entry_acl_from_text_w" CallConv="__stdcall" Arg="ptr ptr int" />
+    <Export Name="archive_entry_acl_next" CallConv="__stdcall" Arg="ptr int ptr ptr ptr ptr ptr" />
+    <Export Name="archive_entry_acl_reset" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_acl_text" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_acl_text_w" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_acl_to_text" CallConv="__stdcall" Arg="ptr ptr int" />
+    <Export Name="archive_entry_acl_to_text_w" CallConv="__stdcall" Arg="ptr ptr int" />
+    <Export Name="archive_entry_acl_types" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_atime" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_atime_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_atime_nsec" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_birthtime" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_birthtime_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_birthtime_nsec" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_clear" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_clone" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_copy_bhfi" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_fflags_text" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_fflags_text_len" CallConv="__stdcall" Arg="ptr ptr long" />
+    <Export Name="archive_entry_copy_fflags_text_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_gname" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_gname_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_hardlink" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_hardlink_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_link" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_link_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_mac_metadata" CallConv="__stdcall" Arg="ptr ptr long" />
+    <Export Name="archive_entry_copy_pathname" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_pathname_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_sourcepath" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_sourcepath_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_stat" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_symlink" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_symlink_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_uname" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_copy_uname_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_ctime" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_ctime_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_ctime_nsec" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_dev" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_dev_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_devmajor" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_devminor" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_digest" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_fflags" CallConv="__stdcall" Arg="ptr ptr ptr" />
+    <Export Name="archive_entry_fflags_text" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_filetype" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_filetype_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_free" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_gid" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_gid_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_gname" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_gname_utf8" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_gname_w" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_hardlink" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_hardlink_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_hardlink_utf8" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_hardlink_w" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_ino" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_ino64" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_ino_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_is_data_encrypted" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_is_encrypted" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_is_metadata_encrypted" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_linkify" CallConv="__stdcall" Arg="ptr ptr ptr" />
+    <Export Name="archive_entry_linkresolver_free" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_linkresolver_new" CallConv="__stdcall" />
+    <Export Name="archive_entry_linkresolver_set_strategy" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_mac_metadata" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_mode" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_mtime" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_mtime_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_mtime_nsec" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_new" CallConv="__stdcall" />
+    <Export Name="archive_entry_new2" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_nlink" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_partial_links" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_pathname" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_pathname_utf8" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_pathname_w" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_perm" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_perm_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_rdev" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_rdev_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_rdevmajor" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_rdevminor" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_set_atime" CallConv="__stdcall" Arg="ptr int64 int" />
+    <Export Name="archive_entry_set_birthtime" CallConv="__stdcall" Arg="ptr int64 int" />
+    <Export Name="archive_entry_set_ctime" CallConv="__stdcall" Arg="ptr int64 int" />
+    <Export Name="archive_entry_set_dev" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_devmajor" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_devminor" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_digest" CallConv="__stdcall" Arg="ptr int ptr" />
+    <Export Name="archive_entry_set_fflags" CallConv="__stdcall" Arg="ptr int int" />
+    <Export Name="archive_entry_set_filetype" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_gid" CallConv="__stdcall" Arg="ptr int64" />
+    <Export Name="archive_entry_set_gname" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_set_gname_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_set_hardlink" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_set_hardlink_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_set_ino" CallConv="__stdcall" Arg="ptr int64" />
+    <Export Name="archive_entry_set_ino64" CallConv="__stdcall" Arg="ptr int64" />
+    <Export Name="archive_entry_set_is_data_encrypted" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_is_metadata_encrypted" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_link" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_set_link_to_hardlink" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_set_link_to_symlink" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_set_link_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_set_mode" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_mtime" CallConv="__stdcall" Arg="ptr int64 int" />
+    <Export Name="archive_entry_set_nlink" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_pathname" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_set_pathname_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_set_perm" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_rdev" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_rdevmajor" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_rdevminor" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_size" CallConv="__stdcall" Arg="ptr int64" />
+    <Export Name="archive_entry_set_symlink" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_set_symlink_type" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_entry_set_symlink_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_set_uid" CallConv="__stdcall" Arg="ptr int64" />
+    <Export Name="archive_entry_set_uname" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_set_uname_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_size" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_size_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_sourcepath" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_sourcepath_w" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_sparse_add_entry" CallConv="__stdcall" Arg="ptr int64 int64" />
+    <Export Name="archive_entry_sparse_clear" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_sparse_count" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_sparse_next" CallConv="__stdcall" Arg="ptr ptr ptr" />
+    <Export Name="archive_entry_sparse_reset" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_stat" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_strmode" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_symlink" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_symlink_type" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_symlink_utf8" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_symlink_w" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_uid" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_uid_is_set" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_uname" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_uname_utf8" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_uname_w" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_unset_atime" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_unset_birthtime" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_unset_ctime" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_unset_mtime" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_unset_size" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_update_gname_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_update_hardlink_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_update_link_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_update_pathname_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_update_symlink_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_update_uname_utf8" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_entry_xattr_add_entry" CallConv="__stdcall" Arg="ptr ptr ptr long" />
+    <Export Name="archive_entry_xattr_clear" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_xattr_count" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_entry_xattr_next" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_entry_xattr_reset" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_errno" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_error_string" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_file_count" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_filter_bytes" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_filter_code" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_filter_count" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_filter_name" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_format" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_format_name" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_free" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_libacl_version" CallConv="__stdcall" />
+    <Export Name="archive_libattr_version" CallConv="__stdcall" />
+    <Export Name="archive_libbsdxml_version" CallConv="__stdcall" />
+    <Export Name="archive_libexpat_version" CallConv="__stdcall" />
+    <Export Name="archive_libiconv_version" CallConv="__stdcall" />
+    <Export Name="archive_liblz4_version" CallConv="__stdcall" />
+    <Export Name="archive_liblzma_version" CallConv="__stdcall" />
+    <Export Name="archive_liblzo2_version" CallConv="__stdcall" />
+    <Export Name="archive_libmd_version" CallConv="__stdcall" />
+    <Export Name="archive_libpcre2_version" CallConv="__stdcall" />
+    <Export Name="archive_libpcre_version" CallConv="__stdcall" />
+    <Export Name="archive_librichacl_version" CallConv="__stdcall" />
+    <Export Name="archive_libxml2_version" CallConv="__stdcall" />
+    <Export Name="archive_libzstd_version" CallConv="__stdcall" />
+    <Export Name="archive_match_exclude_entry" CallConv="__stdcall" Arg="ptr int ptr" />
+    <Export Name="archive_match_exclude_pattern" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_exclude_pattern_from_file" CallConv="__stdcall" Arg="ptr ptr int" />
+    <Export Name="archive_match_exclude_pattern_from_file_w" CallConv="__stdcall" Arg="ptr ptr int" />
+    <Export Name="archive_match_exclude_pattern_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_excluded" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_free" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_match_include_date" CallConv="__stdcall" Arg="ptr int ptr" />
+    <Export Name="archive_match_include_date_w" CallConv="__stdcall" Arg="ptr int ptr" />
+    <Export Name="archive_match_include_file_time" CallConv="__stdcall" Arg="ptr int ptr" />
+    <Export Name="archive_match_include_file_time_w" CallConv="__stdcall" Arg="ptr int ptr" />
+    <Export Name="archive_match_include_gid" CallConv="__stdcall" Arg="ptr int64" />
+    <Export Name="archive_match_include_gname" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_include_gname_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_include_pattern" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_include_pattern_from_file" CallConv="__stdcall" Arg="ptr ptr int" />
+    <Export Name="archive_match_include_pattern_from_file_w" CallConv="__stdcall" Arg="ptr ptr int" />
+    <Export Name="archive_match_include_pattern_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_include_time" CallConv="__stdcall" Arg="ptr int int64 int" />
+    <Export Name="archive_match_include_uid" CallConv="__stdcall" Arg="ptr int64" />
+    <Export Name="archive_match_include_uname" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_include_uname_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_new" CallConv="__stdcall" />
+    <Export Name="archive_match_owner_excluded" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_path_excluded" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_path_unmatched_inclusions" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_match_path_unmatched_inclusions_next" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_path_unmatched_inclusions_next_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_match_set_inclusion_recursion" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_match_time_excluded" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_mbedtls_version" CallConv="__stdcall" />
+    <Export Name="archive_nettle_version" CallConv="__stdcall" />
+    <Export Name="archive_openssl_version" CallConv="__stdcall" />
+    <Export Name="archive_parse_date" CallConv="__stdcall" Arg="int64 ptr" />
+    <Export Name="archive_position_compressed" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_position_uncompressed" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_add_callback_data" CallConv="__stdcall" Arg="ptr ptr int" />
+    <Export Name="archive_read_add_passphrase" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_append_callback_data" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_append_filter" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_read_append_filter_program" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_append_filter_program_signature" CallConv="__stdcall" Arg="ptr ptr ptr long" />
+    <Export Name="archive_read_close" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_data" CallConv="__stdcall" Arg="ptr ptr long" />
+    <Export Name="archive_read_data_block" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_read_data_into_fd" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_read_data_skip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_disk_can_descend" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_disk_current_filesystem" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_disk_current_filesystem_is_remote" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_disk_current_filesystem_is_synthetic" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_disk_descend" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_disk_entry_from_file" CallConv="__stdcall" Arg="ptr ptr int ptr" />
+    <Export Name="archive_read_disk_gname" CallConv="__stdcall" Arg="ptr int64" />
+    <Export Name="archive_read_disk_new" CallConv="__stdcall" />
+    <Export Name="archive_read_disk_open" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_disk_open_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_disk_set_atime_restored" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_disk_set_behavior" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_read_disk_set_gname_lookup" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_read_disk_set_matching" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_read_disk_set_metadata_filter_callback" CallConv="__stdcall" Arg="ptr ptr ptr" />
+    <Export Name="archive_read_disk_set_standard_lookup" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_disk_set_symlink_hybrid" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_disk_set_symlink_logical" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_disk_set_symlink_physical" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_disk_set_uname_lookup" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_read_disk_uname" CallConv="__stdcall" Arg="ptr int64" />
+    <Export Name="archive_read_extract" CallConv="__stdcall" Arg="ptr ptr int" />
+    <Export Name="archive_read_extract2" CallConv="__stdcall" Arg="ptr ptr ptr" />
+    <Export Name="archive_read_extract_set_progress_callback" CallConv="__stdcall" Arg="ptr ptr ptr" />
+    <Export Name="archive_read_extract_set_skip_file" CallConv="__stdcall" Arg="ptr int64 int64" />
+    <Export Name="archive_read_finish" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_format_capabilities" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_free" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_has_encrypted_entries" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_header_position" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_new" CallConv="__stdcall" />
+    <Export Name="archive_read_next_header" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_next_header2" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_open" CallConv="__stdcall" Arg="ptr ptr ptr ptr ptr" />
+    <Export Name="archive_read_open1" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_open2" CallConv="__stdcall" Arg="ptr ptr ptr ptr ptr ptr" />
+    <!-- Preserve the literal stdcall export name on x86. -->
+    <Export Name="_archive_read_open_FILE@8" CallConv="__fastcall" Arch="x86" />
+    <Export Name="archive_read_open_FILE" CallConv="__stdcall" Arg="ptr ptr" Arch="x64 ARM64 ARM64EC" />
+    <Export Name="archive_read_open_fd" CallConv="__stdcall" Arg="ptr int long" />
+    <Export Name="archive_read_open_file" CallConv="__stdcall" Arg="ptr ptr long" />
+    <Export Name="archive_read_open_filename" CallConv="__stdcall" Arg="ptr ptr long" />
+    <Export Name="archive_read_open_filename_w" CallConv="__stdcall" Arg="ptr ptr long" />
+    <Export Name="archive_read_open_filenames" CallConv="__stdcall" Arg="ptr ptr long" />
+    <Export Name="archive_read_open_filenames_w" CallConv="__stdcall" Arg="ptr ptr long" />
+    <Export Name="archive_read_open_memory" CallConv="__stdcall" Arg="ptr ptr long" />
+    <Export Name="archive_read_open_memory2" CallConv="__stdcall" Arg="ptr ptr long long" />
+    <Export Name="archive_read_prepend_callback_data" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_set_callback_data" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_set_callback_data2" CallConv="__stdcall" Arg="ptr ptr int" />
+    <Export Name="archive_read_set_close_callback" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_set_filter_option" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_read_set_format" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_read_set_format_option" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_read_set_open_callback" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_set_option" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_read_set_options" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_set_passphrase_callback" CallConv="__stdcall" Arg="ptr ptr ptr" />
+    <Export Name="archive_read_set_read_callback" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_set_seek_callback" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_set_skip_callback" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_set_switch_callback" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_support_compression_all" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_compression_bzip2" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_compression_compress" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_compression_gzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_compression_lzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_compression_lzma" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_compression_none" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_compression_program" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_support_compression_program_signature" CallConv="__stdcall" Arg="ptr ptr ptr long" />
+    <Export Name="archive_read_support_compression_rpm" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_compression_uu" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_compression_xz" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_all" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_by_code" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_read_support_filter_bzip2" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_compress" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_grzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_gzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_lrzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_lz4" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_lzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_lzma" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_lzop" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_none" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_program" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_read_support_filter_program_signature" CallConv="__stdcall" Arg="ptr ptr ptr long" />
+    <Export Name="archive_read_support_filter_rpm" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_uu" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_xz" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_filter_zstd" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_7zip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_all" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_ar" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_by_code" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_read_support_format_cab" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_cpio" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_empty" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_gnutar" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_iso9660" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_lha" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_mtree" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_rar" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_rar5" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_raw" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_tar" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_warc" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_xar" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_zip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_zip_seekable" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_read_support_format_zip_streamable" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_seek_data" CallConv="__stdcall" Arg="ptr int64 int" />
+    <Export Name="archive_set_error" CallConv="__cdecl" />
+    <Export Name="archive_utility_string_sort" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_version_details" CallConv="__stdcall" />
+    <Export Name="archive_version_number" CallConv="__stdcall" />
+    <Export Name="archive_version_string" CallConv="__stdcall" />
+    <Export Name="archive_wincrypt_version" CallConv="__stdcall" />
+    <Export Name="archive_write_add_filter" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_write_add_filter_b64encode" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_by_name" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_write_add_filter_bzip2" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_compress" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_grzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_gzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_lrzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_lz4" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_lzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_lzma" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_lzop" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_none" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_program" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_write_add_filter_uuencode" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_xz" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_add_filter_zstd" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_close" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_data" CallConv="__stdcall" Arg="ptr ptr long" />
+    <Export Name="archive_write_data_block" CallConv="__stdcall" Arg="ptr ptr long int64" />
+    <Export Name="archive_write_disk_gid" CallConv="__stdcall" Arg="ptr ptr int64" />
+    <Export Name="archive_write_disk_new" CallConv="__stdcall" />
+    <Export Name="archive_write_disk_set_group_lookup" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_write_disk_set_options" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_write_disk_set_skip_file" CallConv="__stdcall" Arg="ptr int64 int64" />
+    <Export Name="archive_write_disk_set_standard_lookup" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_disk_set_user_lookup" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_write_disk_uid" CallConv="__stdcall" Arg="ptr ptr int64" />
+    <Export Name="archive_write_fail" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_finish" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_finish_entry" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_free" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_get_bytes_in_last_block" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_get_bytes_per_block" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_header" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_write_new" CallConv="__stdcall" />
+    <Export Name="archive_write_open" CallConv="__stdcall" Arg="ptr ptr ptr ptr ptr" />
+    <Export Name="archive_write_open2" CallConv="__stdcall" Arg="ptr ptr ptr ptr ptr ptr" />
+    <Export Name="archive_write_open_FILE" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_write_open_fd" CallConv="__stdcall" Arg="ptr int" />
+    <!-- Preserve the literal stdcall export name on x86. -->
+    <Export Name="_archive_write_open_file@8" CallConv="__fastcall" Arch="x86" />
+    <Export Name="archive_write_open_file" CallConv="__stdcall" Arg="ptr ptr" Arch="x64 ARM64 ARM64EC" />
+    <Export Name="archive_write_open_filename" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_write_open_filename_w" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_write_open_memory" CallConv="__stdcall" Arg="ptr ptr long ptr" />
+    <Export Name="archive_write_set_bytes_in_last_block" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_write_set_bytes_per_block" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_write_set_compression_bzip2" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_compression_compress" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_compression_gzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_compression_lzip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_compression_lzma" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_compression_none" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_compression_program" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_write_set_compression_xz" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_filter_option" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_write_set_format" CallConv="__stdcall" Arg="ptr int" />
+    <Export Name="archive_write_set_format_7zip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_ar_bsd" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_ar_svr4" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_by_name" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_write_set_format_cpio" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_cpio_bin" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_cpio_newc" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_cpio_odc" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_cpio_pwb" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_filter_by_ext" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_write_set_format_filter_by_ext_def" CallConv="__stdcall" Arg="ptr ptr ptr" />
+    <Export Name="archive_write_set_format_gnutar" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_iso9660" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_mtree" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_mtree_classic" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_option" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_write_set_format_pax" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_pax_restricted" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_raw" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_shar" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_shar_dump" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_ustar" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_v7tar" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_warc" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_xar" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_format_zip" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_set_option" CallConv="__stdcall" Arg="ptr ptr ptr ptr" />
+    <Export Name="archive_write_set_options" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_write_set_passphrase" CallConv="__stdcall" Arg="ptr ptr" />
+    <Export Name="archive_write_set_passphrase_callback" CallConv="__stdcall" Arg="ptr ptr ptr" />
+    <Export Name="archive_write_set_skip_file" CallConv="__stdcall" Arg="ptr int64 int64" />
+    <Export Name="archive_write_zip_set_compression_bzip2" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_zip_set_compression_deflate" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_zip_set_compression_lzma" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_zip_set_compression_store" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_zip_set_compression_xz" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_write_zip_set_compression_zstd" CallConv="__stdcall" Arg="ptr" />
+    <Export Name="archive_zlib_version" CallConv="__stdcall" />
+  </Dll>
+</LibCreate>

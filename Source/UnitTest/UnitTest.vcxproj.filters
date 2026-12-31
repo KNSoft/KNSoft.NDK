@@ -37,6 +37,9 @@
     <ClCompile Include="Win32\WinSta.c">
       <Filter>Win32</Filter>
     </ClCompile>
+    <ClCompile Include="Win32\ArchiveInt.c">
+      <Filter>Win32</Filter>
+    </ClCompile>
     <ClCompile Include="Win32\HString.c">
       <Filter>Win32</Filter>
     </ClCompile>

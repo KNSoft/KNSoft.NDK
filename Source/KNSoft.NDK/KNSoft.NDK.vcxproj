@@ -229,6 +229,7 @@
     <ClInclude Include="..\Include\KNSoft\NDK\Package\StrSafe.inl" />
     <ClInclude Include="..\Include\KNSoft\NDK\Package\UnitTest.h" />
     <ClInclude Include="..\Include\KNSoft\NDK\Win32\AdvAPI32.h" />
+    <ClInclude Include="..\Include\KNSoft\NDK\Win32\ArchiveInt.h" />
     <ClInclude Include="..\Include\KNSoft\NDK\Win32\CBS\CbsApi.h" />
     <ClInclude Include="..\Include\KNSoft\NDK\Win32\CBS\CbsCore.h" />
     <ClInclude Include="..\Include\KNSoft\NDK\Win32\ComBase\ComBase.h" />
@@ -312,6 +313,9 @@
     <None Include="..\Include\KNSoft\NDK\Win32\msidle\msidle.inl" />
     <None Include="..\Include\KNSoft\NDK\Win32\Shell32.inl" />
     <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Precomp4C_LibCreate Include="WinAPI\KNSoft.NDK.ArchiveInt.xml" />
   </ItemGroup>
   <ItemGroup>
     <Precomp4C_LibCreate Include="WinAPI\KNSoft.NDK.Ntdll.Hash.xml" />

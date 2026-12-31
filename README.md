@@ -36,6 +36,9 @@ The following features **are NOT enabled by default**, reference corresponding h
 - Ntdll Hash API (`(A_SHA/MD4/MD5)(Init/Update/Final)`)
   - [Ntdll.Hash.h](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/Include/KNSoft/NDK/Win32/Ntdll/Ntdll.Hash.h)
   - KNSoft.NDK.Ntdll.Hash.lib (Generated from [KNSoft.NDK.Ntdll.Hash.xml](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/KNSoft.NDK/WinAPI/KNSoft.NDK.Ntdll.Hash.xml))
+- Windows internal libarchive (`archiveint.dll`)
+  - [ArchiveInt.h](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/Include/KNSoft/NDK/Win32/ArchiveInt.h)
+  - KNSoft.NDK.ArchiveInt.lib (Generated from [KNSoft.NDK.ArchiveInt.xml](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/KNSoft.NDK/WinAPI/KNSoft.NDK.ArchiveInt.xml))
 - Ntdll CRT
   - KNSoft.NDK.Ntdll.CRT.lib (Generated from [KNSoft.NDK.Ntdll.CRT.xml](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/KNSoft.NDK/WinAPI/KNSoft.NDK.Ntdll.CRT.xml))
 - Windows API import library addendum
@@ -76,6 +79,7 @@ The following features **are enabled by default**, can be excluded by defining c
 [KNSoft.NDK](https://github.com/KNSoft/KNSoft.NDK) is licensed under the [MIT](https://github.com/KNSoft/KNSoft.NDK/blob/main/LICENSE) license.
 
 The content from the following public project(s):
+- [libarchive](https://github.com/libarchive/libarchive) - [BSD-2-Clause](https://github.com/KNSoft/KNSoft.NDK/blob/main/Source/Include/KNSoft/NDK/Win32/ArchiveInt.h)
 - phnt (from [winsiderss/systeminformer](https://github.com/winsiderss/systeminformer/tree/master/phnt)) - [MIT](https://github.com/winsiderss/phnt/blob/master/LICENSE)
 
 And public sources were lawfully used:
